@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration</title>
+    <!-- bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <div class="row ">
+
+        <div class="col-4"></div>
+        <div class="col-4 border border-1 border- mt-5" style="box-shadow: 10px 5px 10px 5px rgb(0, 0, 0);">
+            <div class="text-center">
+            <img src="data:image/jpeg;base64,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"
+                alt="" width="30%" height="30%">
+</div>
+            <div class="form-floating mb-3 mt-5">
+                <input type="text" class="form-control" id="uname" placeholder="UserName">
+                <label for="floatingInput">UserName</label>
+            </div>
+            <div class="form-floating">
+                <input type="text" class="form-control" id="acnumber" placeholder="Account Number">
+                <label for="acnumber">Account Number</label>
+            </div> <br>
+            <div class="form-floating">
+                <input type="password" class="form-control" id="password" placeholder="Password">
+                <label for="Password">Password</label>
+            </div> <br>
+            <div class="text-center">
+                <button type="button" class="btn btn-primary text-dark" onclick="register()">Register</button>
+            </div> <br>
+            <div class="text-center">
+                <a href="./index.html">Sign Up</a>
+            </div>
+        </div>
+        <div class="col-4"></div>
+    </div>
+
+
+
+    <script>
+
+        function register() {
+        const uname=document.getElementById('uname').value
+        const acnumber=document.getElementById('acnumber').value
+        const password=document.getElementById('password').value
+        let customer={
+            username:uname,
+            id:acnumber,
+            password:password
+        }
+         if (uname === "" || acnumber === "" || password === "") {
+        alert("Please fill in all fields before submitting.");
+        return; 
+    }
+        if(customer.id in localStorage){
+            alert("Account Number Already Exists")
+        }
+        else{
+            localStorage.setItem(customer.id,JSON.stringify(customer))
+            alert("Customer Details Added")
+            document.getElementById('uname').value=""
+            const acnumber=document.getElementById('acnumber').value=""
+            const password=document.getElementById('password').value=""
+        }
+
+    }
+    function login() {
+        window.location='login.html'
+    }
+    </script>
+</body>
+
+</html>
